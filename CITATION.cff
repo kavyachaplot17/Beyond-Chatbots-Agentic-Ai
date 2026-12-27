@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the published paper using the Zenodo record."
+type: software
+title: "Beyond Chatbots: Agentic AI Research Repository"
+authors:
+  - family-names: Chaplot
+    given-names: Kavya
+  - family-names: Sharma
+    given-names: Mohit
+  - family-names: Khandelwal
+    given-names: Girraj
+url: "https://zenodo.org/records/24900681"
